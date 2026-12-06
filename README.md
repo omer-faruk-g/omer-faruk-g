@@ -52,6 +52,6 @@ En büyük hayalim: Kendi işletim sistemimi 0'dan kodlamak.
   <a href="https://xn--ubkd1teori1yapan1merf1-bic.my.canva.site/">Kişisel site</a>
 </p>
 -->
-
+Bana hem **destek olmak** hem de buraya eklemediğim projeleri ulaşmak için aşağıdaki bağlantıya **Tıklayın!**     
 [💸 Destek Olmak için Tıkla!](https://buymeacoffee.com/ohe1017fgb)
 
